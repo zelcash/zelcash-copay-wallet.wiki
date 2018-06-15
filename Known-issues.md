@@ -1,0 +1,2 @@
+- [X] Shows 'Send Bitcoin' instead of 'Send Zelcash'
+- [ ] Shows double sent transaction
